@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perigon News Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Global News Search</h1>
+        </header>
+
+        <section class="filters">
+            <div class="input-group">
+                <label>City & Country</label>
+                <input type="text" id="cityInput" placeholder="e.g. New York, US">
+            </div>
+            <div class="input-group">
+                <label>Radius (km)</label>
+                <input type="number" id="radiusInput" value="50">
+            </div>
+            <div class="input-group">
+                <label>From</label>
+                <input type="date" id="startDate">
+            </div>
+            <div class="input-group">
+                <label>To</label>
+                <input type="date" id="endDate">
+            </div>
+            <button id="searchBtn">Find News</button>
+        </section>
+
+        <div id="loading" class="hidden">Searching local stories...</div>
+
+        <main id="newsGrid" class="news-grid">
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
